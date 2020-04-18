@@ -1,4 +1,4 @@
-Welcome to the com.castsoftware.uc.sendcredentials.blackboxes wiki!
+Welcome to the com.castsoftware.uc.sendcrypto.blackboxes wiki!
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
 
@@ -36,14 +36,18 @@ Please note that `sendCrypto method` are usually named: `setKey` in the .Net wor
 | Library name             | class package name                        | promoted in AIP since V. |
 | -------------------------|:----------------------------------------- |:----------------------- |
 | XXXXX                    | xxxxxxxx                                  | not yet |
+| Java Cryptographic Extension (JCE) | javax.cypto.Cipher              | not yet |
 
 
 **Upside** (not yet implemented)
 
 | Library name             | class package name                        | status                  |
 | -------------------------|:----------------------------------------- |:----------------------- |
-| Bouncy Castel            | to be determined                          | not yet defined|            
+| Apache Commons Codec     | org.apache.commons.codec.digest.HmacUtils | not yet defined|   
+| Bouncy Castel            | to be determined                          | not yet defined|          
 | Spring Security          | org.springframework.security. TBD         | not yet defined|
+
+
 
 and more to come as soon as reported by observation in the field and systematic researches
 
