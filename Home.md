@@ -29,14 +29,15 @@ When your JEE application uses some libraries having sendCrypto methods, and you
 How can one notice such a configuration is required ?
 When a `sendCrypto method` is listed in the SecurityAnalyzer.log after the message :    
 **`2020-03-28 15:39:27,170 INFO  SecurityAnalyzer.BlackboxDynamic BlackboxInputsAndTargets Method without neither implementation nor definition for the current flaw search:`**    
-Please note that `sendCrypto method` are usually named: `setKey` in the .Net world.   
+Please note that `sendCrypto method` are usually named: `set_Key` in the .Net world (auto-implemented Key property)
 
 **List of supported libraries and classes** (partial support) for the last release :    
 
 | Library name             | class package name                        | promoted in AIP since V. |
 | -------------------------|:----------------------------------------- |:----------------------- |
-| XXXXX                    | xxxxxxxx                                  | not yet |
-| Java Cryptographic Extension (JCE) | javax.cypto.Cipher              | not yet |
+| System.Security.Cryptography| TripleDESCryptoServiceProvider         | not yet |
+| System.Security.Cryptography| TripleDES                              | not yet |
+| System.Security.Cryptography| SymmetricAlgorithm                     | not yet |
 
 
 **Upside** (not yet implemented)
@@ -44,7 +45,8 @@ Please note that `sendCrypto method` are usually named: `setKey` in the .Net wor
 | Library name             | class package name                        | status                  |
 | -------------------------|:----------------------------------------- |:----------------------- |
 | Apache Commons Codec     | org.apache.commons.codec.digest.HmacUtils | not yet defined|   
-| Bouncy Castel            | to be determined                          | not yet defined|          
+| Bouncy Castel            | to be determined                          | not yet defined|     
+| Java Cryptographic Extension (JCE) | javax.cypto.Cipher              | not yet defined|     
 | Spring Security          | org.springframework.security. TBD         | not yet defined|
 
 
