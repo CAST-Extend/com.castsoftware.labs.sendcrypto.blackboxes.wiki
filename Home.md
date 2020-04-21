@@ -48,8 +48,9 @@ Please note that `sendCrypto method` are usually named: `set_Key` in the .Net wo
 | Bouncy Castel            | to be determined                          | not yet defined|     
 | Java Cryptographic Extension (JCE) | javax.cypto.Cipher              | not yet defined|     
 | Spring Security          | org.springframework.security. TBD         | not yet defined|
-
-
+| System.Security.Cryptography| TripleDESCng                           | not yet |
+| System.Security.Cryptography| TripleDESCryptoServiceProvider         | not yet |
+| System.Security.Cryptography| derived classes of SymmetricAlgorithm  | not yet |
 
 and more to come as soon as reported by observation in the field and systematic researches
 
@@ -136,4 +137,8 @@ none
 * Initial publication
 * Define 1 skeleton for a .Net method, to be completed during the pilot (even after a Manage Extension)
 
+## Version 1.0.1 Release Notes
+* Private release  
 
+## Version 1.0.2 Release Notes
+* Adding set_Key() method for 3 MS System.Security.Cryptography classes    
