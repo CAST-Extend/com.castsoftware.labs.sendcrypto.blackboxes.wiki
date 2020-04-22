@@ -49,7 +49,6 @@ Please note that `sendCrypto method` are usually named: `set_Key` in the .Net wo
 | Java Cryptographic Extension (JCE) | javax.cypto.Cipher              | not yet defined|     
 | Spring Security          | org.springframework.security. TBD         | not yet defined|
 | System.Security.Cryptography| TripleDESCng                           | not yet |
-| System.Security.Cryptography| TripleDESCryptoServiceProvider         | not yet |
 | System.Security.Cryptography| derived classes of SymmetricAlgorithm  | not yet |
 
 and more to come as soon as reported by observation in the field and systematic researches
