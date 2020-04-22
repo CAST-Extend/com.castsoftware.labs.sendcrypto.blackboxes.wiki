@@ -142,3 +142,6 @@ none
 
 ## Version 1.0.2 Release Notes
 * Adding set_Key() method for 3 MS System.Security.Cryptography classes    
+
+## Version 1.0.3 Release Notes
+* Fix loading WARN in version 1.0.2 : 2 blaxkbox files were incorrectly named. File extension must be .blackbox.xml    
