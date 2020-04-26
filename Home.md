@@ -51,7 +51,7 @@ Please note that `sendCrypto method` are usually named: `set_Key` in the .Net wo
 | System.Security.Cryptography| TripleDESCng                           | not yet |
 | System.Security.Cryptography| derived classes of SymmetricAlgorithm  | not yet |
 | JSON Web Token support for the JVM 0.4 API| io.jsonwebtoken.JwtParser.setSigningKey()  | not yet |
-
+| Spring Security OAuth2 client | org.springframework.security.oauth2.client.OAuth2RestTemplate  | not yet |
 
 and more to come as soon as reported by observation in the field and systematic researches
 
