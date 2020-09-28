@@ -146,3 +146,6 @@ none
 
 ## Version 1.0.3 Release Notes
 * Fix loading WARN in version 1.0.2 : 2 blaxkbox files were incorrectly named. File extension must be .blackbox.xml    
+
+## Version 1.0.4 Release Notes
+* Fix typo in class name (java)  
